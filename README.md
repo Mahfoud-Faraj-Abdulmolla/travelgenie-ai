@@ -43,8 +43,24 @@ Clone the repository and install the dependencies:
 ```bash
 git clone [https://github.com/Mahfoud-Faraj-Abdulmolla/TravelGenie-Project.git](https://github.com/Mahfoud-Faraj-Abdulmolla/TravelGenie-Project.git)
 cd TravelGenie-Project
-pip install -r requirements.txt
+pip install -r requirements.txt 
 
 ---
 
-## hi
+### 2. Configuration
+Create a .env file in the root directory and add your OpenAI API Key:
+```bash
+OPENAI_API_KEY=your_api_key_here
+```
+---
+
+### 3. Usage
+Launch the Streamlit server:
+```bash
+streamlit run app.py
+```
+## 👨‍💻 Developer
+Eng. Mahfoud Abdulmolla AI Engineer Associate Portfolio
+
+Developed as part of an AI Associate Portfolio to demonstrate practical implementation of Generative AI and Web Development.
+
