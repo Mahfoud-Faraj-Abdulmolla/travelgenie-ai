@@ -44,7 +44,7 @@ Clone the repository and install the dependencies:
 git clone [https://github.com/Mahfoud-Faraj-Abdulmolla/TravelGenie-Project.git](https://github.com/Mahfoud-Faraj-Abdulmolla/TravelGenie-Project.git)
 cd TravelGenie-Project
 pip install -r requirements.txt 
-
+```
 ---
 
 ### 2. Configuration
