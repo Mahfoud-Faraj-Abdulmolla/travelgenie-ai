@@ -1,1 +1,1 @@
-# travelgenie-ai
+# Travelgenie-AI
